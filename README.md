@@ -2,7 +2,7 @@
 
 An agentic AI sales copilot. Give it a company URL and your agency's offer; a **Google Gemini** agent researches the company with its own tools, qualifies the lead against your **Ideal Customer Profile**, writes a **3-step personalized outreach campaign**, and holds everything in a **human-in-the-loop approval gate** before export.
 
-**Live demo:** _added after deployment_ · **Stack:** Next.js 16 (App Router, TypeScript) · Gemini 2.5 Flash (function calling + structured output) · Supabase (PostgreSQL) · Tailwind CSS · Zod
+**Live demo:** **https://b2b-lead-outreach-agent.vercel.app** (setup check: [`/api/health`](https://b2b-lead-outreach-agent.vercel.app/api/health)) · **Stack:** Next.js 16 (App Router, TypeScript) · Gemini 2.5 Flash (function calling + structured output) · Supabase (PostgreSQL) · Tailwind CSS · Zod
 
 ![Agent Studio: live timeline, dossier and outreach](docs/screenshots/02-full-result.png)
 
