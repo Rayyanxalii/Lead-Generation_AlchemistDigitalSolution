@@ -112,3 +112,14 @@ create trigger outreach_drafts_set_updated_at
 alter table public.leads            enable row level security;
 alter table public.agent_runs       enable row level security;
 alter table public.outreach_drafts  enable row level security;
+
+-- ---------------------------------------------------------------------
+-- Table privileges for the server role.
+-- Newer Supabase projects no longer auto-grant access to tables created in
+-- the SQL editor, so without this the server gets "permission denied".
+-- Only service_role (our secret key) is granted; anon/authenticated get nothing.
+-- ---------------------------------------------------------------------
+grant usage on schema public to service_role;
+grant select, insert, update, delete
+  on public.leads, public.agent_runs, public.outreach_drafts
+  to service_role;

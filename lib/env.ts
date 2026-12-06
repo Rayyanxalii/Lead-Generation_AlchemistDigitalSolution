@@ -25,8 +25,9 @@ export function getSupabaseUrl(): string {
   return requireEnv("SUPABASE_URL");
 }
 
-export function getSupabaseServiceRoleKey(): string {
-  return requireEnv("SUPABASE_SERVICE_ROLE_KEY");
+// Supabase's server-side "secret" key (sb_secret_...). The older service_role key also works here.
+export function getSupabaseSecretKey(): string {
+  return requireEnv("SUPABASE_SECRET_KEY");
 }
 
 // Optional: returns null when no webhook is configured, so callers can simply skip dispatch.

@@ -8,8 +8,9 @@ const TABLES = ["leads", "agent_runs", "outreach_drafts"] as const;
 
 async function checkTable(table: string): Promise<{ ok: boolean; error?: string }> {
   try {
-    // head: true asks only for the row count, so no lead data is read.
-    const { error } = await getSupabase().from(table).select("*", { count: "exact", head: true });
+    // Reads at most one id. (A count-only "head" request would hide the error message,
+    // because head responses have no body.)
+    const { error } = await getSupabase().from(table).select("id").limit(1);
     return error ? { ok: false, error: error.message } : { ok: true };
   } catch (err) {
     return { ok: false, error: err instanceof Error ? err.message : String(err) };
@@ -20,7 +21,7 @@ export async function GET() {
   const env = {
     GEMINI_API_KEY: Boolean(process.env.GEMINI_API_KEY),
     SUPABASE_URL: Boolean(process.env.SUPABASE_URL),
-    SUPABASE_SERVICE_ROLE_KEY: Boolean(process.env.SUPABASE_SERVICE_ROLE_KEY),
+    SUPABASE_SECRET_KEY: Boolean(process.env.SUPABASE_SECRET_KEY),
   };
 
   const tables: Record<string, { ok: boolean; error?: string }> = {};
