@@ -30,6 +30,9 @@ export interface TechSignalsResult {
   security: { https: boolean; hsts: boolean; content_security_policy: boolean };
   gaps: Gap[];
   gap_counts: Record<GapSeverity, number>;
+  // false when the fetched page was a redirect, bot check or empty JavaScript shell:
+  // on-page SEO/tracking/conversion gaps are then skipped because they can't be judged.
+  audit_reliable: boolean;
   notes: string[];
 }
 
@@ -60,11 +63,57 @@ export function detectTechAndSignals(
     content_security_policy: Boolean(lowerHeaders["content-security-policy"]),
   };
 
-  const gaps = findGaps(tech_stack, seo, performance, security);
+  const reliability = assessPageReliability($);
+  const allGaps = findGaps(tech_stack, seo, performance, security);
+  // On an unreliable page, "nothing found" means "nothing to look at", not "they lack it",
+  // so only the HTTPS/HSTS facts (which come from the connection itself) are kept.
+  const gaps = reliability.reliable ? allGaps : allGaps.filter((g) => g.area === "security");
   const gap_counts = { high: 0, medium: 0, low: 0 };
   for (const gap of gaps) gap_counts[gap.severity]++;
 
-  return { tech_stack, detections, seo, performance, security, gaps, gap_counts, notes: buildNotes(tech_stack, $) };
+  const notes = buildNotes(tech_stack);
+  if (!reliability.reliable) notes.unshift(reliability.reason);
+
+  return {
+    tech_stack,
+    detections,
+    seo,
+    performance,
+    security,
+    gaps,
+    gap_counts,
+    audit_reliable: reliability.reliable,
+    notes,
+  };
+}
+
+/**
+ * Detects pages that don't represent the real site: redirect pages, bot-protection
+ * challenges, and JavaScript shells with almost no text in the HTML.
+ */
+function assessPageReliability($: cheerio.CheerioAPI): { reliable: true } | { reliable: false; reason: string } {
+  const text = $("body").clone().find("script, style, noscript").remove().end().text().replace(/\s+/g, " ").trim();
+  const hasMetaRefresh = $('meta[http-equiv="refresh" i]').length > 0;
+  const looksLikeInterstitial =
+    /^(redirecting|please wait|loading|just a moment|checking your browser|attention required|enable javascript)/i.test(text);
+
+  if (hasMetaRefresh || looksLikeInterstitial) {
+    return {
+      reliable: false,
+      reason:
+        "UNRELIABLE AUDIT: the fetched page is a redirect or bot-check page, not the real homepage. " +
+        "On-page SEO, tracking and conversion gaps were NOT assessed. Do not claim the site lacks a title, analytics, chat, etc.",
+    };
+  }
+  if (text.length < 300) {
+    return {
+      reliable: false,
+      reason:
+        `UNRELIABLE AUDIT: the homepage HTML contains only ${text.length} characters of text (likely rendered by JavaScript in the browser). ` +
+        "On-page SEO, tracking and conversion gaps were NOT assessed. Do not claim the site lacks a title, analytics, chat, etc.",
+    };
+  }
+  return { reliable: true };
 }
 
 // ---------------------------------------------------------------------------
@@ -296,12 +345,8 @@ function findGaps(
 }
 
 /** Honest caveats so the model doesn't over-trust a thin result. */
-function buildNotes(stack: Record<TechCategory, string[]>, $: cheerio.CheerioAPI): string[] {
+function buildNotes(stack: Record<TechCategory, string[]>): string[] {
   const notes: string[] = [];
-  const visibleTextLength = $("body").text().replace(/\s+/g, " ").trim().length;
-  if (visibleTextLength < 300) {
-    notes.push("Very little text in the HTML: the site is likely rendered by JavaScript, so some tools and content may be missed.");
-  }
   if (stack.analytics.includes("Google Tag Manager")) {
     notes.push("Google Tag Manager can load more tools at runtime that are not visible in the HTML.");
   }

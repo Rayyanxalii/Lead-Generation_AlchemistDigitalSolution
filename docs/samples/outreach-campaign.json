@@ -1,0 +1,30 @@
+{
+  "cold_email": {
+    "step_order": 1,
+    "subject": "allbirds store performance and ai",
+    "body": "Hi {{first_name}},\n\nNoticing the recent shift toward AI integration after the recent business pivot, I took a look under the hood of the Allbirds digital storefront.\n\nRight now, the homepage HTML sits at 795 KB, and visitors browsing items like your Wool Runners do not have access to an instant chat assistant to answer sizing or material questions on the spot.\n\nAre you currently exploring ways to streamline storefront performance and capture those visitor questions automatically?\n\n{{sender_name}}",
+    "status": "pending_approval",
+    "version": 1
+  },
+  "follow_up_email": {
+    "step_order": 2,
+    "subject": "Re: allbirds store performance and ai",
+    "body": "Hi {{first_name}},\n\nFollowing up briefly on my previous note. Beyond the 795 KB homepage weight, I also noticed there is currently no structured JSON-LD data implemented across the product pages.\n\nAdding that data helps unlock rich search results for items like your Tree Runners directly in Google. Is that something your team has on the roadmap for this quarter?\n\n{{sender_name}}",
+    "status": "pending_approval",
+    "version": 1
+  },
+  "linkedin_connection": {
+    "step_order": 3,
+    "subject": null,
+    "body": "Hi {{first_name}}, saw the news about the recent AI pivot and strategic restructuring at Allbirds. I run custom web and AI development for e-commerce brands. Would love to connect here and share a few notes on storefront speed optimization.",
+    "status": "pending_approval",
+    "version": 1
+  },
+  "linkedin_dm": {
+    "step_order": 3,
+    "subject": null,
+    "body": "Thanks for connecting, {{first_name}}. When you get a spare minute, I would love to share a quick technical breakdown on trimming down that 795 KB homepage HTML. Open to taking a look?",
+    "status": "pending_approval",
+    "version": 1
+  }
+}

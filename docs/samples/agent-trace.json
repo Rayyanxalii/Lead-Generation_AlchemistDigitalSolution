@@ -1,0 +1,71 @@
+{
+  "model": "gemini-2.5-flash",
+  "status": "completed",
+  "total_latency_ms": 18961,
+  "steps": [
+    {
+      "step": 1,
+      "kind": "tool",
+      "tool": "fetch_company_website",
+      "input": {
+        "url": "https://allbirds.com"
+      },
+      "status": "success",
+      "latency_ms": 3200
+    },
+    {
+      "step": 2,
+      "kind": "tool",
+      "tool": "detect_tech_and_signals",
+      "input": {
+        "url": "https://allbirds.com"
+      },
+      "status": "success",
+      "latency_ms": 1488
+    },
+    {
+      "step": 3,
+      "kind": "tool",
+      "tool": "search_recent_company_news",
+      "input": {
+        "context": "sustainable shoes apparel",
+        "company_name": "Allbirds"
+      },
+      "status": "success",
+      "latency_ms": 628
+    },
+    {
+      "step": 4,
+      "kind": "reasoning",
+      "tool": "compile_dossier",
+      "input": {
+        "notes_chars": 1893,
+        "tool_results": 3
+      },
+      "status": "success",
+      "latency_ms": 7084
+    },
+    {
+      "step": 5,
+      "kind": "reasoning",
+      "tool": "icp_scoring",
+      "input": {
+        "company": "Allbirds",
+        "icp_offer": "AI Automation & Custom Web Development for E-Commerce & SaaS brands"
+      },
+      "status": "success",
+      "latency_ms": 2979
+    },
+    {
+      "step": 6,
+      "kind": "reasoning",
+      "tool": "copywriting",
+      "input": {
+        "fit_score": 85,
+        "pitch_angle": "Transform your 795 KB Shopify storefront with high-conversion AI and speed optimization"
+      },
+      "status": "success",
+      "latency_ms": 2233
+    }
+  ]
+}

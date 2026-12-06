@@ -1,0 +1,154 @@
+{
+  "company": {
+    "name": "Allbirds",
+    "website": "https://www.allbirds.com/",
+    "industry": "E-commerce - Footwear & Apparel",
+    "one_liner": "Allbirds offers sustainable footwear and apparel made from natural and renewable materials like superfine Merino wool, tree fiber, and sugarcane for eco-conscious consumers.",
+    "description": "Allbirds is a sustainable lifestyle brand founded in New Zealand in 2014 that creates footwear and apparel using renewable materials instead of petroleum-based synthetics. Operating as a certified B Corp, the company has grown from its initial Wool Runner product into a widely recognized everyday casual wear brand. Facing recent market challenges and strategic shifts, Allbirds continues to prioritize sustainability and natural innovation.",
+    "headquarters": null,
+    "business_model": "B2C",
+    "target_customers": [
+      "Eco-conscious everyday consumers",
+      "Casual footwear shoppers",
+      "Sustainable fashion buyers"
+    ]
+  },
+  "contacts": {
+    "emails": [
+      "help@allbirds.com"
+    ],
+    "phones": [],
+    "social_links": {
+      "github": null,
+      "tiktok": "https://www.tiktok.com/@weareallbirds",
+      "twitter": "https://twitter.com/allbirds",
+      "youtube": "https://www.youtube.com/channel/UCnGErLCau5qNJ0Xwe6uEyTw",
+      "facebook": "https://www.facebook.com/weareallbirds",
+      "linkedin": null,
+      "instagram": "https://www.instagram.com/allbirds"
+    }
+  },
+  "offerings": {
+    "pricing_model": "Product prices from $60 to over $105",
+    "value_propositions": [
+      "Making better things in a better way",
+      "Using natural, renewable materials like Merino wool and tree fiber instead of petroleum-based synthetics",
+      "Providing casual comfort without sacrificing style"
+    ],
+    "core_products_services": [
+      "Wool Runners",
+      "Tree Runners",
+      "Cruiser Slip Ons",
+      "Canvas Shoes",
+      "Apparel & Accessories",
+      "Digital Gift Cards"
+    ]
+  },
+  "key_people": [
+    {
+      "name": "Tim Brown",
+      "role": "Co-Founder"
+    },
+    {
+      "name": "Joey Zwillinger",
+      "role": "Co-Founder"
+    },
+    {
+      "name": "Jamie McLellan",
+      "role": "Designer of the Original Wool Runner"
+    }
+  ],
+  "tech_stack": {
+    "other": [],
+    "analytics": [
+      "Google Tag Manager",
+      "Microsoft Clarity"
+    ],
+    "hosting_cdn": [
+      "Cloudflare"
+    ],
+    "chat_support": [],
+    "cms_ecommerce": [
+      "Shopify"
+    ],
+    "marketing_pixel": [],
+    "frontend_framework": []
+  },
+  "recent_news": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcnZrb2NmdVJGTlJhYU5OSEtyZFZkM1pDRjBQd1kyNDNWWEx5NWlVTXctVkRMaFdRRXNwLTYwUWRmWW8zZjhjd2Q0b3dQZS1TN2ZRdE1XdllHdmF6SGtJVTFyc0QtUEFDRTdLc3dyY2lXVjN2VUNrTkhYQXI2bmxGZUhTa1VVNkRscEpkY0VQbXJhNG8tOUM5eUpKdWRmSkNrMkE?oc=5",
+      "date": "2026-06-18",
+      "signal": "hiring",
+      "source": "The Business Journals",
+      "headline": "Columbia hires ex-Allbirds CEO to lead footwear brand",
+      "why_it_matters": "Leadership changes at the executive level indicate ongoing restructuring and shifts in strategic direction."
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWkVvM0NkMXhjV2plam5pajJCM0RPRHhDTnlKZTNFQTZsV3p2UmhPQm9tWG1zTy1nZ1hIZGVvcUcwT1QzaEZ2c1BmQVVDbW9oYkdjcnhGaHhuQXg3Y0NlMk05SFZVN2RFb0xyZ2hYODFncGF6WGFBRVgxZzd3SVY0VG1CVGgtWHBVYUFF?oc=5",
+      "date": "2026-05-23",
+      "signal": "strategy_shift",
+      "source": "Fortune",
+      "headline": "The Everlane and Allbirds sagas prove that consumers won't pay more for virtue",
+      "why_it_matters": "Market commentary highlights pressures around premium pricing on sustainable goods, signaling potential messaging or pricing adjustments."
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGstY2xkaXNqUjlWVldEWEhLNUpiejlycGt1bWUyQ3cwbE9wRkdLQnZkcmpUc1BtTzZFUmFYOExldklCVXNzRm9jbks3SXRCbkJsa3dFYl9TVWN3Uno3ajFNbDYxcThhRHVlcEU4bzd0WUQ3Q3gwSzFTaUhJMVNqZnhWQlVxdHp1V1kzMXlEYzRzaEM0WXc?oc=5",
+      "date": "2026-04-20",
+      "signal": "strategy_shift",
+      "source": "Retail Dive",
+      "headline": "Why Allbirds is eating crow",
+      "why_it_matters": "Highlights operational hurdles and strategic difficulties that may impact vendor or partner decisions."
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkxJUklwa2RMRFdMWkFNVElzYjR4LUFIeGRkOWlDRWY2aEtlNU1OQ05kRmtwMm94TlNFam42OElqN2pTWTRrdUowUk1GN2EwOHZXVGJLUkZ4cTNjMzIxSURYb1FnRk5aT3plcEczdUVyWlFUMnptclBBeUgycGhHOFJJUU1mc00?oc=5",
+      "date": "2026-04-15",
+      "signal": "strategy_shift",
+      "source": "Complex",
+      "headline": "Allbirds Is Pivoting to AI After Selling Its Shoe Business for $39M",
+      "why_it_matters": "Major shifts in corporate strategy and asset sales signal profound reorganization across the business."
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcko0YUN2R3d1UVprN1RDZW03MkprWjFKVjE5aDlIbzFHQkUzNDZsUDZsZXNCWHVLZVU4eVRjc1VmMTZGUi03MzJJekh5dF83SnhhQk5BLW1EV1hBR2lyOGF2blZxTGZ0cTF3QmpMcUdFUks5S2h5WHRXVkRVY3JUaEFNNkJiUk51WDBOUmR2Y2Itc2hHR29qcXBCbFk2cTVvbkE4b2RabWQ5d09jRVFZ?oc=5",
+      "date": "2026-04-02",
+      "signal": "strategy_shift",
+      "source": "Forbes",
+      "headline": "Allbirds’ 99% Stock Wipeout Reveals Hard Lessons For Leaders",
+      "why_it_matters": "Severe financial devaluation requires careful risk assessment when engaging in B2B transactions."
+    }
+  ],
+  "digital_gaps": [
+    {
+      "area": "seo",
+      "source": "tech_audit",
+      "finding": "No structured data (JSON-LD), so no rich results like ratings, prices or FAQs in Google",
+      "severity": "medium"
+    },
+    {
+      "area": "performance",
+      "source": "tech_audit",
+      "finding": "Homepage HTML is 795 KB (heavy; fast sites are usually under 300 KB)",
+      "severity": "medium"
+    },
+    {
+      "area": "conversion",
+      "source": "tech_audit",
+      "finding": "No live chat or AI chatbot, so visitor questions go unanswered (AI assistant opportunity)",
+      "severity": "medium"
+    },
+    {
+      "area": "tracking",
+      "source": "tech_audit",
+      "finding": "No ad or retargeting pixels (Meta, Google Ads, LinkedIn, TikTok)",
+      "severity": "low"
+    }
+  ],
+  "growth_signals": [
+    "Expanded product selection featuring new collections such as the Terralux™ Collection and various slip-on styles.",
+    "Strategic corporate pivots and restructuring reported heavily across financial and retail media."
+  ],
+  "data_limitations": [
+    "Headquarters location was not explicitly mentioned in the fetched sources.",
+    "Pricing page returned a 404 error, so pricing models are estimated from product display items."
+  ],
+  "research_confidence": "high"
+}

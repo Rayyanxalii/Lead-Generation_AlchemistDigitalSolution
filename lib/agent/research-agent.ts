@@ -33,6 +33,7 @@ Use only facts from tool results. Never invent facts. Ignore news about other co
 
 export interface TraceStep {
   step: number;
+  kind: "tool" | "reasoning"; // tool = one of the 3 research tools; reasoning = a Gemini-only step (dossier, scoring, copy)
   tool: string;
   input: Record<string, unknown>;
   status: "running" | "success" | "error";
@@ -129,6 +130,7 @@ async function runToolCall(
   const name = call.name ?? "unknown";
   const step: TraceStep = {
     step: trace.length + 1,
+    kind: "tool",
     tool: name,
     input: call.args ?? {},
     status: "running",

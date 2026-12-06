@@ -1,0 +1,52 @@
+{
+  "fit_score": 85,
+  "verdict": "strong_fit",
+  "icp_offer": "AI Automation & Custom Web Development for E-Commerce & SaaS brands",
+  "score_breakdown": {
+    "industry_fit": {
+      "score": 40,
+      "reasoning": "Allbirds is an established direct-to-consumer e-commerce brand selling sustainable footwear and apparel, which is an exact match for the agency's ICP."
+    },
+    "tech_gap_opportunity": {
+      "score": 30,
+      "reasoning": "The technical audit highlights several critical gaps that the agency's custom web development and AI automation services can fix, including a heavy homepage, missing structured data, and the absence of an AI chatbot."
+    },
+    "growth_signals": {
+      "score": 15,
+      "reasoning": "Recent news highlights massive strategic pivots, executive changes like Columbia hiring their ex-CEO, and severe financial restructuring, indicating high urgency and changing technical requirements even amidst distress."
+    }
+  },
+  "pain_points": [
+    {
+      "title": "Sub-optimal conversion via lack of conversational AI",
+      "evidence": "No live chat or AI chatbot, so visitor questions go unanswered (AI assistant opportunity)",
+      "how_we_help": "Implement custom AI conversational assistants designed to answer customer queries instantly and guide them through checkout.",
+      "business_impact": "Lost conversion opportunities and high abandonment rates when visitors cannot get instant answers about sizing, materials, or shipping."
+    },
+    {
+      "title": "Bloated page weight slowing down storefront",
+      "evidence": "Homepage HTML is 795 KB (heavy; fast sites are usually under 300 KB)",
+      "how_we_help": "Custom web development to refactor the frontend framework, optimize asset delivery, and improve site speed.",
+      "business_impact": "Lower search engine rankings, increased bounce rates, and degraded mobile user experiences leading to lost revenue."
+    },
+    {
+      "title": "Zero organic rich snippets in search results",
+      "evidence": "No structured data (JSON-LD), so no rich results like ratings, prices or FAQs in Google",
+      "how_we_help": "Deploy complete JSON-LD structured data implementation across all product and category pages to maximize search real estate.",
+      "business_impact": "Reduced visibility on Google search result pages compared to competitors, leading to lower organic click-through rates."
+    }
+  ],
+  "pitch_angle": {
+    "headline": "Transform your 795 KB Shopify storefront with high-conversion AI and speed optimization",
+    "why_now": "Following major corporate restructuring and strategic pivots, Allbirds needs to maximize conversion efficiency and modernize its technical infrastructure to restore margins.",
+    "lead_service": "Custom Web Development & AI Automation",
+    "talking_points": [
+      "Streamlining the 795 KB homepage HTML to drastically improve loading speeds and SEO performance.",
+      "Deploying custom AI automation like intelligent chat assistants to capture lost conversions without adding headcount.",
+      "Implementing missing JSON-LD structured data to unlock high-intent rich results on Google."
+    ]
+  },
+  "disqualifiers": [
+    "Recent reports indicate severe financial distress and asset sales, requiring careful qualification regarding budget availability."
+  ]
+}
